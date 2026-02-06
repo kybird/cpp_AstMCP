@@ -1,0 +1,4 @@
+fastmcp>=0.4.0
+duckdb>=0.9.0
+click>=8.0.0
+libclang>=16.0.0
